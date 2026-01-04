@@ -28,7 +28,7 @@
     "eslint-config-next": "^15.5.4",
     "lucide-react": "^0.544.0",
     "nanoid": "^5.1.6",
-    "next": "^15.5.4",
+    "next": "15.5.9",
     "next-auth": "^4.24.11",
     "postcss": "^8.5.6",
     "prisma": "^6.16.3",
